@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>web personal</title>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css
+        ">
+        <!--ESTILO CSS-->
+        <style>
+            body {
+                background-color: #f4f4f4;
+                font-family: Arial, sans-serif;
+                margin:0;
+                padding:0;
+                line-height:1.6;
+            }
+            h1,h2,h3,h4{
+                color: #333;
+            }
+            /*====ENCABEZADO====*/
+            header{
+                background-image: url('images/fondo.jpg');
+                background-size: cover;
+                height: 250px;
+                background-position: 100% 45%;
+                background-color: #000;
+                color:white;
+                text-align:center;
+                padding: 20px;
+            }
+            header h1{
+                color: white;
+            }
+            nav li{
+                list-style: none;
+                padding: 0;
+            }
+            nav ul li{
+                display: inline;
+                margin: 0 15px;
+            }
+            nav ul li a{
+                color: white;
+                text-align: none;
+                font-weight: bold;
+            }
+            nav a:hover{
+                color: #00b4d8;
+            }
+            /*====CONTENIDO====*/
+            main{
+                padding: 20px;
+            }
+            section,article,aside{
+                background-color: #cca9dd;
+                padding: 15px;
+                margin: 15px;
+                margin-bottom: 15px;
+                border-radius: 5px;
+                box-shadow: 0 0 5px rgba(0,0,0,0.1);
+                text-align: center;
+                color: white;
+                align-items: center;
+            }
+            /*===ASIDE===*/
+            aside{
+                background-color: #aa00ff;
+                border-left: 4px double #4a14bc;
+            }
+            footer{
+                background-color: #333;
+                text-align: center;
+                color: #ffffff;
+                padding: 10px;
+            }
+            .social-icons{
+                margin-top: 10px;
+                background-color: #333;
+            }
+            .social-icons a{
+                color: white;
+                margin: 0 10px;
+                font-size: 1.5em;
+            }
+            .social-icons a:hover{
+                color: #00b4d8;
+            }
+        </style>
+    </head>
+    <body>
+        <!--ENCABEZADO-->
+        <header>
+            <h1>WEB PERSONAL</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">PRESENTACIÓN</a></li>
+                    <li><a href="gustos.html">GUSTOS</a></li>
+                </ul>
+            </nav>
+        </header>
+        <!--CONTENIDO PRINCIPAL-->
+        <main>  
+            <section>
+                <table border="1">
+                <caption>Videojuegos Favoritos</caption>
+                <thead>
+                    <tr>
+                        <th>Nombre</th>
+                        <th>Año</th>
+                        <th>Horas Jugadas</th>
+                    </tr>
+                </thead>
+                <body>
+                    <tr>
+                        <td>God of War</td>
+                        <td>2017</td>
+                        <td>132</td>
+                    </tr>
+                    <tr>
+                        <td>Fornite</td>
+                        <td>2017</td>
+                        <td>800</td>
+                    </tr>
+                    <tr>
+                        <td>Need for Speed</td>
+                        <td>2020</td>
+                        <td>20</td>
+                    </tr>
+                </body>
+            </table>
+            </section>
+            <!--2da seccion-->
+            <article>
+                <h2>Comidas Favoritas</h2>
+                <ol type="I">
+                    <li>Hamburguesas</li>
+                    <li>Enchiladas</li>
+                    <li>Pizza</li>
+                </ol>
+            </article>
+            <!--3er seccion-->
+            <aside>
+                <h3>Video Chistoso</h3>
+                <iframe src="https://www.youtube.com/embed/vUqiIV31DRs?si=u3Cdeqczn2D5f4ui" allowfullscreen></iframe>
+            </aside>
+        </main>
+        <!--PIE DE PAGINA-->
+        <footer>
+            <p>&copf; 2025 Web sobre mi | Contacto:info@utleon.edu.mx</p>
+            <section class="social-icons">
+                <a href="https://www.facebook.com/" target="_blank">
+                    <i class="fab fa-facebook"></i>
+                </a>
+                <a href="https://www.instagram.com/" target="_blank">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="https://x.com/" target="_blank">
+                    <i class="fab fa-twitter"></i>
+                </a>
+            </section>
+        </footer>
+    </body>
+</html>
